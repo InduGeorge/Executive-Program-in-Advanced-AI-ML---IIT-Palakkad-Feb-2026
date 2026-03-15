@@ -1,0 +1,1 @@
+# Executive-Program-in-Advanced-AI-ML---IIT-Palakkad-Feb-2026
